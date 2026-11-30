@@ -48,6 +48,6 @@ manifest:
       revision: main
     - name: zmk-tom-oled
       remote: pukuhei
-      revision: main
+      revision: bbfe71944182539551326a2a76aa02505f3e9e98 # v0.4 向けになる前（bbfe719、ZMK v0.3 / LVGL 8）
   self:
     path: config
